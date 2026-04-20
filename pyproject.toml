@@ -1,0 +1,36 @@
+[project]
+name = "soundpainter"
+version = "1.0.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "librosa>=0.11.0",
+    "numpy>=2.4.4",
+    "opencv-python-headless>=4.13.0.92",
+    "pyqt6>=6.11.0",
+    "soundfile>=0.13.1",
+]
+
+[dependency-groups]
+dev = [
+    "pycrucible>=0.4.6",
+]
+
+[tool.pycrucible]
+entrypoint = "src/sound_painter.py" # Use forward slashes; PyCrucible handles them internally
+
+[tool.pycrucible.patterns]
+include = [
+    "src/**/*.py",   # Explicitly target the src folder
+    "src/**/*.svg",
+    "src/**/*.png",
+    "src/**/*.ui",
+]
+exclude = [
+    ".venv/**/*",
+    "**/__pycache__/**",
+    ".git/**/*",
+    ".idea/**/*",
+    "test_data/**",
+]

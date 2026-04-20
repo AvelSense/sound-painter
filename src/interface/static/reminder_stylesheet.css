@@ -1,0 +1,86 @@
+*{
+	border: none;
+	background-color: transparent;
+	background: transparent;
+	padding: 0;
+	margin: 0;
+	color: #009DE3;
+}
+
+#centralwidget{
+	background-color: #969696;
+}
+QPushButton{
+	font: 12pt "Times New Roman";
+	text-align: center;
+	padding: 3px 5px;
+	border-top-left-radius: 5px;
+	border-bottom-left-radius: 5px;
+	border-top-right-radius: 5px;
+	border-bottom-right-radius: 5px;
+	background-color: #606060;
+	color: #969696;
+}
+
+QLabel, QLineEdit{
+	color: #ffffff;
+	font: 12pt "Times New Roman";
+	qproperty-alignment: 'AlignVCenter | AlignHCenter';
+	border-top-left-radius: 5px;
+	border-bottom-left-radius: 5px;
+	border-top-right-radius: 5px;
+	border-bottom-right-radius: 5px;
+	background-color: #606060;
+}
+
+QLabel[icon="true"]{
+	color: transparent;
+	background-color: transparent;
+	max-width: 10000;
+}
+
+QLabel[viz="true"]{
+	color: transparent;
+	background-color: transparent;
+	max-width: 10000px;
+}
+
+QLabel[telemetry="true"]{
+	max-height: 35px;
+	max-width: 155px;
+}
+
+#label_driving_modes{
+	min-width: 400px;
+	max-width: 10000px;
+}
+#label_notification{
+	font: 12pt "Times New Roman";
+	qproperty-alignment: 'AlignVCenter | AlignHLeft';
+	color: #FFED00;
+	background-color: transparent;
+	min-height: 20px;
+	min-width: 150px;
+	max-width: 10000px;
+}
+
+QLineEdit{
+	max-width: 100;
+}
+
+#centre_right_slide{
+	border-color: rgb(0, 255, 0);
+	selection-background-color: rgb(62, 229, 255);
+	border-top-left-radius: 10px;
+	border-bottom-left-radius: 10px;
+	background: #606060;
+}
+
+
+#notification_container{
+	border-color: rgb(0, 255, 0);
+	selection-background-color: rgb(62, 229, 255);
+	border-bottom-right-radius: 10px;
+	border-bottom-left-radius: 10px;
+	background: #606060;
+}
